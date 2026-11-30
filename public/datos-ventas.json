@@ -1,15 +1,15 @@
 [
   {
     "fecha": "2024-11-30",
-    "ventasBrutas": 1280000,
-    "efectivo": 780000,
-    "tarjetas": 155000,
-    "transferencias": 345000,
+    "ventasBrutas": 435000,
+    "efectivo": 255000,
+    "tarjetas": 95000,
+    "transferencias": 85000,
     "addi": 0,
-    "costoVentas": 542000,
+    "costoVentas": 234000,
     "gastosFijos": 0,
     "gastosVariables": 0,
-    "numeroVentas": 11
+    "numeroVentas": 3
   },
   {
     "fecha": "2024-12-01",
