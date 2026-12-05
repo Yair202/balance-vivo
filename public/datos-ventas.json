@@ -1,17 +1,5 @@
 [
   {
-    "fecha": "2024-12-04",
-    "ventasBrutas": 420000,
-    "efectivo": 215000,
-    "tarjetas": 0,
-    "transferencias": 205000,
-    "addi": 0,
-    "costoVentas": 179000,
-    "gastosFijos": 0,
-    "gastosVariables": 0,
-    "numeroVentas": 6
-  },
-  {
     "fecha": "2024-12-05",
     "ventasBrutas": 750000,
     "efectivo": 395000,
@@ -6834,7 +6822,7 @@
     "tarjetas": 0,
     "transferencias": 200000,
     "addi": 0,
-    "costoVentas": 283000,
+    "costoVentas": 225000,
     "gastosFijos": 0,
     "gastosVariables": 0,
     "numeroVentas": 4
@@ -6846,7 +6834,7 @@
     "tarjetas": 0,
     "transferencias": 175000,
     "addi": 0,
-    "costoVentas": 160000,
+    "costoVentas": 102000,
     "gastosFijos": 0,
     "gastosVariables": 0,
     "numeroVentas": 4
@@ -6858,7 +6846,7 @@
     "tarjetas": 0,
     "transferencias": 605000,
     "addi": 135000,
-    "costoVentas": 492000,
+    "costoVentas": 434000,
     "gastosFijos": 0,
     "gastosVariables": 0,
     "numeroVentas": 7
@@ -6894,7 +6882,7 @@
     "tarjetas": 0,
     "transferencias": 105000,
     "addi": 0,
-    "costoVentas": 111000,
+    "costoVentas": 53000,
     "gastosFijos": 0,
     "gastosVariables": 0,
     "numeroVentas": 2
@@ -6930,7 +6918,7 @@
     "tarjetas": 100000,
     "transferencias": 65000,
     "addi": 0,
-    "costoVentas": 118000,
+    "costoVentas": 60000,
     "gastosFijos": 0,
     "gastosVariables": 0,
     "numeroVentas": 3
@@ -6954,7 +6942,7 @@
     "tarjetas": 105000,
     "transferencias": 270000,
     "addi": 260000,
-    "costoVentas": 412000,
+    "costoVentas": 238000,
     "gastosFijos": 0,
     "gastosVariables": 0,
     "numeroVentas": 9
@@ -6978,7 +6966,7 @@
     "tarjetas": 95000,
     "transferencias": 120000,
     "addi": 180000,
-    "costoVentas": 372000,
+    "costoVentas": 314000,
     "gastosFijos": 0,
     "gastosVariables": 0,
     "numeroVentas": 7
@@ -7098,7 +7086,7 @@
     "tarjetas": 0,
     "transferencias": 205000,
     "addi": 130000,
-    "costoVentas": 181000,
+    "costoVentas": 123000,
     "gastosFijos": 0,
     "gastosVariables": 0,
     "numeroVentas": 4
@@ -7146,7 +7134,7 @@
     "tarjetas": 0,
     "transferencias": 365000,
     "addi": 0,
-    "costoVentas": 280000,
+    "costoVentas": 222000,
     "gastosFijos": 0,
     "gastosVariables": 0,
     "numeroVentas": 8
@@ -7194,7 +7182,7 @@
     "tarjetas": 0,
     "transferencias": 75000,
     "addi": 0,
-    "costoVentas": 157000,
+    "costoVentas": 99000,
     "gastosFijos": 0,
     "gastosVariables": 0,
     "numeroVentas": 4
@@ -7230,7 +7218,7 @@
     "tarjetas": 0,
     "transferencias": 420000,
     "addi": 638000,
-    "costoVentas": 727000,
+    "costoVentas": 669000,
     "gastosFijos": 0,
     "gastosVariables": 0,
     "numeroVentas": 10
@@ -7278,7 +7266,7 @@
     "tarjetas": 0,
     "transferencias": 355000,
     "addi": 195000,
-    "costoVentas": 381000,
+    "costoVentas": 323000,
     "gastosFijos": 0,
     "gastosVariables": 0,
     "numeroVentas": 8
@@ -7290,7 +7278,7 @@
     "tarjetas": 75000,
     "transferencias": 235000,
     "addi": 340000,
-    "costoVentas": 452000,
+    "costoVentas": 394000,
     "gastosFijos": 0,
     "gastosVariables": 0,
     "numeroVentas": 10
@@ -7338,7 +7326,7 @@
     "tarjetas": 0,
     "transferencias": 30000,
     "addi": 0,
-    "costoVentas": 123000,
+    "costoVentas": 65000,
     "gastosFijos": 0,
     "gastosVariables": 0,
     "numeroVentas": 2
@@ -7674,21 +7662,21 @@
     "tarjetas": 250000,
     "transferencias": 945000,
     "addi": 290000,
-    "costoVentas": 1064000,
+    "costoVentas": 948000,
     "gastosFijos": 0,
     "gastosVariables": 0,
     "numeroVentas": 18
   },
   {
     "fecha": "2026-12-04",
-    "ventasBrutas": 631000,
-    "efectivo": 180000,
+    "ventasBrutas": 1056000,
+    "efectivo": 520000,
     "tarjetas": 0,
     "transferencias": 451000,
-    "addi": 0,
-    "costoVentas": 340000,
+    "addi": 85000,
+    "costoVentas": 508000,
     "gastosFijos": 0,
     "gastosVariables": 0,
-    "numeroVentas": 6
+    "numeroVentas": 9
   }
 ]
