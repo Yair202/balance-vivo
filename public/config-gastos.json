@@ -1,7 +1,7 @@
 {
   "gastosFijosMensuales": 3100000,
   "pctGastosVariables": 5,
-  "pctComisiones": 3,
+  "pctComisiones": 2,
   "pctAddiIntermediacion": 6.5,
   "pctAddiIva": 1.235,
   "addiNumeroMiercolesHabil": 1
