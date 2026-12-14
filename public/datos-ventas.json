@@ -7681,14 +7681,14 @@
   },
   {
     "fecha": "2026-12-14",
-    "ventasBrutas": 935000,
+    "ventasBrutas": 1200000,
     "efectivo": 530000,
     "tarjetas": 255000,
-    "transferencias": 150000,
+    "transferencias": 415000,
     "addi": 0,
-    "costoVentas": 455000,
+    "costoVentas": 600000,
     "gastosFijos": 0,
     "gastosVariables": 0,
-    "numeroVentas": 6
+    "numeroVentas": 7
   }
 ]
