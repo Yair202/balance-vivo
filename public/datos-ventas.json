@@ -1,15 +1,15 @@
 [
   {
     "fecha": "2024-12-22",
-    "ventasBrutas": 8331000,
-    "efectivo": 5375000,
-    "tarjetas": 993000,
-    "transferencias": 1963000,
+    "ventasBrutas": 5945000,
+    "efectivo": 3329000,
+    "tarjetas": 908000,
+    "transferencias": 1708000,
     "addi": 0,
-    "costoVentas": 3976000,
+    "costoVentas": 2930000,
     "gastosFijos": 0,
     "gastosVariables": 0,
-    "numeroVentas": 80
+    "numeroVentas": 61
   },
   {
     "fecha": "2024-12-23",
@@ -7678,5 +7678,17 @@
     "gastosFijos": 0,
     "gastosVariables": 0,
     "numeroVentas": 43
+  },
+  {
+    "fecha": "2026-12-22",
+    "ventasBrutas": 1150000,
+    "efectivo": 295000,
+    "tarjetas": 0,
+    "transferencias": 855000,
+    "addi": 0,
+    "costoVentas": 645000,
+    "gastosFijos": 0,
+    "gastosVariables": 0,
+    "numeroVentas": 12
   }
 ]
