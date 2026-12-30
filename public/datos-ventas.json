@@ -7669,14 +7669,14 @@
   },
   {
     "fecha": "2026-12-29",
-    "ventasBrutas": 2870000,
+    "ventasBrutas": 3240000,
     "efectivo": 1550000,
     "tarjetas": 0,
-    "transferencias": 1105000,
-    "addi": 215000,
-    "costoVentas": 1658000,
+    "transferencias": 1235000,
+    "addi": 455000,
+    "costoVentas": 1843000,
     "gastosFijos": 0,
     "gastosVariables": 0,
-    "numeroVentas": 27
+    "numeroVentas": 30
   }
 ]
